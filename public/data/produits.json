@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "nom": "iPhone 16 - 256 GB",
+    "detail": "96% Batterie",
+    "description": "Apple iPhone 16 128 GB, puce A18, appareil photo double capteur. Débloqué tout opérateur, livré avec câble de charge.",
+    "prix": 9500,
+    "categorie": "electronique",
+    "ville": "Casablanca",
+    "vendeur": "Amine",
+    "vedette": true,
+    "contact": {
+      "nom": "Alaoui",
+      "prenom": "Amine",
+      "email": "amine@gmail.com",
+      "telephone": "06 12 11 21 31"
+    },
+    "images": [
+      "/images/iphone16.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "nom": "Samsung S26 Ultra 256GB",
+    "detail": "Avec boîte",
+    "description": "Samsung Galaxy S26 Ultra 256 GB, écran AMOLED, quad caméra. Vendu avec sa boîte et son chargeur d'origine.",
+    "prix": 9650,
+    "categorie": "electronique",
+    "ville": "Rabat",
+    "vendeur": "Yassine",
+    "vedette": true,
+    "contact": {
+      "nom": "Tazi",
+      "prenom": "Yassine",
+      "email": "yassine@gmail.com",
+      "telephone": "06 12 13 23 33"
+    },
+    "images": [
+      "/images/s26.jpg"
+    ]
+  },
+  {
+    "id": 7,
+    "nom": "iPhone 15 Pro Max",
+    "detail": "91% Batterie",
+    "description": "iPhone 15 Pro Max en titane, batterie à 91 %, aucune rayure. Vendu avec câble.",
+    "prix": 9200,
+    "categorie": "electronique",
+    "ville": "Marrakech",
+    "vendeur": "Sara",
+    "vedette": false,
+    "contact": {
+      "nom": "Bellingham",
+      "prenom": "Sara",
+      "email": "sara@gmail.com",
+      "telephone": "06 12 17 27 37"
+    },
+    "images": [
+      "/images/iphone15promax.jpg"
+    ]
+  },
+  {
+    "id": 8,
+    "nom": "iPhone 16 Pro Max 256GB",
+    "detail": "Avec boîte",
+    "description": "iPhone 16 Pro Max 256 GB avec boîte et accessoires. Comme neuf.",
+    "prix": 13500,
+    "categorie": "electronique",
+    "ville": "Casablanca",
+    "vendeur": "Hamza",
+    "vedette": false,
+    "contact": {
+      "nom": "Alaoui",
+      "prenom": "Hamza",
+      "email": "hamza@gmail.com",
+      "telephone": "06 12 18 28 38"
+    },
+    "images": [
+      "/images/iphone16promax.jpg"
+    ]
+  },
+  {
+    "id": 9,
+    "nom": "iPhone 13 mini 128 GB",
+    "detail": "87% Batterie",
+    "description": "iPhone 13 mini 128 GB, batterie à 87 %. Petit format, parfait état de marche.",
+    "prix": 2700,
+    "categorie": "electronique",
+    "ville": "Fès",
+    "vendeur": "Imane",
+    "vedette": false,
+    "contact": {
+      "nom": "Benani",
+      "prenom": "Imane",
+      "email": "imane@gmail.com",
+      "telephone": "06 12 19 29 39"
+    },
+    "images": [
+      "/images/iphone13.jpg"
+    ]
+  },
+  {
+    "id": 10,
+    "nom": "Samsung S23 Plus",
+    "detail": "256 GB - 12 GB RAM",
+    "description": "Samsung Galaxy S23 Plus, 256 GB et 12 GB de RAM. Écran fluide 120 Hz.",
+    "prix": 4900,
+    "categorie": "electronique",
+    "ville": "Tanger",
+    "vendeur": "Omar",
+    "vedette": false,
+    "contact": {
+      "nom": "Tazi",
+      "prenom": "Omar",
+      "email": "omar@gmail.com",
+      "telephone": "06 12 20 30 40"
+    },
+    "images": [
+      "/images/s23plus.jpg"
+    ]
+  },
+  {
+    "id": 11,
+    "nom": "Samsung S25 Ultra",
+    "detail": "256 GB 12 GB RAM",
+    "description": "Samsung Galaxy S25 Ultra, 256 GB et 12 GB de RAM, S Pen inclus.",
+    "prix": 10000,
+    "categorie": "electronique",
+    "ville": "Agadir",
+    "vendeur": "Nada",
+    "vedette": false,
+    "contact": {
+      "nom": "Idrissi",
+      "prenom": "Nada",
+      "email": "nada@gmail.com",
+      "telephone": "06 12 21 31 41"
+    },
+    "images": [
+      "/images/s25ultra.jpg"
+    ]
+  },
+  {
+    "id": 12,
+    "nom": "Redmi 14",
+    "detail": "256 GB 8 GB RAM",
+    "description": "Redmi 14, 256 GB et 8 GB de RAM. Grande batterie, idéal au quotidien.",
+    "prix": 1500,
+    "categorie": "electronique",
+    "ville": "Rabat",
+    "vendeur": "Anas",
+    "vedette": false,
+    "contact": {
+      "nom": "Chraibi",
+      "prenom": "Anas",
+      "email": "anas@gmail.com",
+      "telephone": "06 12 22 32 42"
+    },
+    "images": [
+      "/images/redmi14.jpg"
+    ]
+  },
+  {
+    "id": 13,
+    "nom": "Samsung Galaxy A50",
+    "detail": "64 GB 4 GB RAM",
+    "description": "Samsung Galaxy A50, 64 GB et 4 GB de RAM. Fonctionne parfaitement.",
+    "prix": 900,
+    "categorie": "electronique",
+    "ville": "Casablanca",
+    "vendeur": "Salma",
+    "vedette": false,
+    "contact": {
+      "nom": "Berrada",
+      "prenom": "Salma",
+      "email": "salma@gmail.com",
+      "telephone": "06 12 23 33 43"
+    },
+    "images": [
+      "/images/galaxya50.jpg"
+    ]
+  },
+  {
+    "id": 14,
+    "nom": "iPhone 8 Plus",
+    "detail": "79% Batterie",
+    "description": "iPhone 8 Plus, batterie à 79 %. Bon téléphone de secours.",
+    "prix": 800,
+    "categorie": "electronique",
+    "ville": "Marrakech",
+    "vendeur": "Mehdi",
+    "vedette": false,
+    "contact": {
+      "nom": "Bellingham",
+      "prenom": "Mehdi",
+      "email": "mehdi@gmail.com",
+      "telephone": "06 12 24 34 44"
+    },
+    "images": [
+      "/images/iphone8plus.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "nom": "TV 50\" OLED",
+    "detail": "Samsung Glare Free",
+    "description": "Téléviseur Samsung OLED 50 pouces avec dalle anti-reflets, télécommande incluse. Image impeccable.",
+    "prix": 2900,
+    "categorie": "electronique",
+    "ville": "Casablanca",
+    "vendeur": "Karim",
+    "vedette": true,
+    "contact": {
+      "nom": "Berrada",
+      "prenom": "Karim",
+      "email": "karim@gmail.com",
+      "telephone": "06 12 16 26 36"
+    },
+    "images": [
+      "/images/tv.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "nom": "Dacia Sandero - Diesel",
+    "detail": "76 000 Km",
+    "description": "Dacia Sandero diesel, 76 000 km, première main, entretien régulier, papiers à jour. Visite technique valable.",
+    "prix": 96000,
+    "categorie": "voitures-motos",
+    "ville": "Rabat",
+    "vendeur": "Auto Atlas",
+    "vedette": true,
+    "contact": {
+      "nom": "Benani",
+      "prenom": "Auto Atlas",
+      "email": "autoatlas@gmail.com",
+      "telephone": "06 12 12 22 32"
+    },
+    "images": [
+      "/images/dacia.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "nom": "Honda CB1000 Hornet SP",
+    "detail": "Très bon état",
+    "description": "Honda CB1000 Hornet SP en très bon état, révisée récemment, aucun frais à prévoir.",
+    "prix": 76000,
+    "categorie": "voitures-motos",
+    "ville": "Agadir",
+    "vendeur": "Reda",
+    "vedette": true,
+    "contact": {
+      "nom": "Idrissi",
+      "prenom": "Reda",
+      "email": "reda@gmail.com",
+      "telephone": "06 12 14 24 34"
+    },
+    "images": [
+      "/images/honda.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "nom": "Chaussures en cuir original",
+    "detail": "Pointure 42",
+    "description": "Chaussures en cuir véritable, pointure 42, confortables et très peu portées.",
+    "prix": 450,
+    "categorie": "vetements",
+    "ville": "Fès",
+    "vendeur": "SiHmed",
+    "vedette": true,
+    "contact": {
+      "nom": "Chraibi",
+      "prenom": "SiHmed",
+      "email": "sihmed@gmail.com",
+      "telephone": "06 12 15 25 35"
+    },
+    "images": [
+      "/images/chaussures.jpg"
+    ]
+  }
+]
